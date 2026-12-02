@@ -52,7 +52,8 @@ Each view of the data provided is named following the convention: **LLC_XXXX.SCH
 * **LLC_XXXX** is the project number
 * **SCHEMA** is the provenance (e.g. the name of a specific LPS or linked data source)
 * **name** is the dataset name (as selected on the data request form)
-* **vXXXX_ yyyyddmm** is the version number and date associated with the dataset.
+* **vXXXX_ yyyyddmm** is the version number and date associated with the dataset.  
+N.B. Due to a column limit in the SQL Server, if a dataset contains more than 1,000 variables it is split into two or more parts in the TRE. These parts are indicated by '_n' between the version number and date in the file name, e.g.: **vXXXX_1_yyyymmdd**. Datasets can be re-joined using the unique identifier **llc_xxxx_stud_id**.
 
 Associated metadata (value and variable labels) are also provided as database views. A **codelist library** of all codelists requested for any project to date are available to researchers for reference purposes.  
 
