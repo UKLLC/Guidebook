@@ -1,5 +1,5 @@
 # Getting started
->Last modified: 30 Sep 2026
+>Last modified: 02 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>The basics of working in the UK LLC Trusted Research Environment (TRE).</strong></div>
 <br>
 
@@ -86,7 +86,7 @@ As data processing/analysis syntax can produce multiple outputs, each file shoul
 ## 5. Metadata
 All metadata are provided as database views in schemas accessible to everyone in the TRE. Metadata are split into **value labels** called ‘VALUE.all_values’ and **variable labels** called ‘DESCS.all_descriptions’. Using the variables ‘table_name’ and ‘TABLE_SCHEMA’, metadata can be linked to your data. Like all data, metadata can be viewed, queried and linked to your data using different software packages - see [**Available software guide**](../user_guide/usingsoftware.md).
 
-Value and variable labels are available for LPS data and the majority of NHS England data. NHS England metadata are primarily sourced from an NHS metadata API, but there are gaps, which we will fill from alternative sources. In the interim, please use: <strong><a href="https://digital.nhs.uk/services/data-access-request-service-dars/dars-products-and-services/metadata-dashboard" target="_blank" rel="noopener noreferrer">https://digital.nhs.uk/services/data-access-request-service-dars/dars-products-and-services/metadata-dashboard</a></strong>.
+Value and variable labels are available for LPS data and the majority of NHS England data. NHS England metadata are primarily sourced from an NHS metadata API, but there are gaps, which we will fill from alternative sources. In the interim, please use the <strong><a href="https://www.datadictionary.nhs.uk/" target="_blank" rel="noopener noreferrer">NHS England Data Dictionary</a></strong>.
 
 ## 6. Understanding your project's denominator
 A file called '**study_permissions**_v000_yyyymmdd' is automatically provisioned to all projects. This dataset serves as the denominator, or 'spine', for all LPS participants in the UK LLC TRE. The date in the file name relates to the Freeze to which each project is fixed. 

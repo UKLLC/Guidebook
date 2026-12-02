@@ -1,5 +1,5 @@
 # Using Git
->Last modified: 03 Sep 2025
+>Last modified: 02 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>How to use UK LLC Git repositories to promote reproducible and reusable research.</strong></div>
 <br>
 Click on the YouTube link below for a video guide (5 minutes). Alternatively, scroll down to follow the written step-by-step instructions.
@@ -154,7 +154,7 @@ To set your repository to **Public** visibility:
 
 ## How to use another researcher's syntax - ReadAll GitLab
 If you wish to use code developed by another researcher you need to **clone** the repository from the ReadAll GitLab:
-1.	Within the SeRP navigate to <strong><a href="https://gitlab.ukllc.ukserp.ac.uk" target="_blank" rel="noopener noreferrer">https://gitlab.ukllc.ukserp.ac.uk</a></strong> or click on UKLLC GitLab from the SeRP desktop. Recommended browser: Mozilla Firefox.
+1.	Within the TRE click on **UKLLC GitLab** from the SeRP desktop.
 2.	From main menu select “Groups” > “View all groups”, select “UKLLC”, then select “ReadAll”.
 3.	Here you will see all repositories returned to UK LLC, select the repository you want to clone and click on the Clone dropdown and copy the text under “Clone with SSH”:  
 
