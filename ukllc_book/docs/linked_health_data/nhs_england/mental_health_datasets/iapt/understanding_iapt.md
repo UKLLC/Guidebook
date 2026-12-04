@@ -1,5 +1,5 @@
 # Understanding the IAPT V2 dataset
->Last modified: 15 Oct 2026
+>Last modified: 04 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px; "><strong>IAPT includes adults who are referred in England for depression, anxiety, or related conditions under the NHS Talking Therapies for Anxiety and Depression Service. The IAPT V2 dataset covers referrals received from October 2019 onwards.</strong></div>
 
 ## 1. Introduction
@@ -159,7 +159,7 @@ The UK LLC TRE includes IAPT V2 records for participants in partner LPS and only
 * **Variable and value labels**  
 UK LLC is infilling missing variable and value labels in the NHSE datasets in the TRE. Where variable labels have been added by UK LLC, rather than being found in NHSE documentation, this is made apparent by the phrase 'label added by UK LLC' being included in the variable label.  
 * **Missing data**  
-The amount of missing data varies widely between variables and across datasets. Throughout 2026, we will update this section with information about missingness in the IAPT dataset.
+The amount of missing data varies widely between variables and across datasets. Throughout 2027, we will update this section with information about missingness in the IAPT dataset.
 
 ## 11. Tips for researchers using IAPT V2 in the UK LLC TRE
 Please also see the list of [**mental health FAQs**](../mh_faq.md)

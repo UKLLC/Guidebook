@@ -1,5 +1,5 @@
 # Understanding the Emergency Care Dataset (ECDS)
->Last modified: 27 Feb 2026
+>Last modified: 04 Dec 2026
 
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>ECDS is a record of Accident & Emergency (A&E) attendances in NHS hospitals in England.</strong></div>  
 
@@ -63,7 +63,7 @@ More detailed information about the UK LLC's ECDS extract is [here](../ecds/ecds
 * **Variable and value labels**  
 UK LLC is infilling missing variable and value labels in the NHSE datasets in the TRE. Where variable labels have been added by UK LLC, rather than being found in NHSE documentation, this is made apparent by the phrase 'label added by UK LLC' being included in the variable label.
 * **Missing data**  
-The amount of missing data varies widely between variables and across datasets. Throughout 2026, we will update this section with information about missingness in the ECDS.
+The amount of missing data varies widely between variables and across datasets. Throughout 2027, we will update this section with information about missingness in the ECDS.
 
 
 ## 11. Tips for researchers using ECDS in the UK LLC TRE

@@ -1,5 +1,5 @@
 # Understanding the CSDS
->Last modified: 20 Mar 2026
+>Last modified: 04 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px; "><strong>The Community Services Dataset (CSDS) is a secondary uses dataset containing information about adults and children supported by community-based health services.</strong></div>
 
 ## 1. Introduction
@@ -119,7 +119,7 @@ The UK LLC TRE includes CSDS records for participants in partner LPS and only wh
 * **Variable and value labels**  
 UK LLC is infilling missing variable and value labels in the NHSE datasets in the TRE. Where variable labels have been added by UK LLC, rather than being found in NHSE documentation, this is made apparent by the phrase 'label added by UK LLC' being included in the variable label.  
 * **Missing data**  
-The amount of missing data varies widely between variables and across datasets. Throughout 2026, we will update this section with information about missingness in the CSDS.
+The amount of missing data varies widely between variables and across datasets. Throughout 2027, we will update this section with information about missingness in the CSDS.
 
 ## 11. Tips for researchers using the CSDS in the UK LLC TRE
 1. Descriptions of the variables included in the dataset can be downloaded from the **Enhanced Technical Output Specification** available from [NHS England](https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-sets/community-services-data-set/implementing-the-community-services-data-set-csds-v1.6-tools-and-guidance). 
