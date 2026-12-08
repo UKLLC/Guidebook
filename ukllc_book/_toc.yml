@@ -110,7 +110,7 @@ parts:
           file: docs/lps_data/lps_profiles/alspac.ipynb
           sections:
             - title: Datasets
-              file: docs/lps_data/datasets/alspac/datasets/alspac_datasets.
+              file: docs/lps_data/datasets/alspac/datasets/alspac_datasets.ipynb
             - title: ALSPAC tips & FAQs
               file: docs/lps_data/lps_profiles/tips/alspac_tips.md
         - title: BCS70
