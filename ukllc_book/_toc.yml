@@ -374,7 +374,7 @@ parts:
                 - title: Met Office climate observations
                   file: docs/linked_geo_data/environmental_datasets/neighbourhood_datasets/met_office/met_office.ipynb
                 - title: Sun Probability Framework
-                  file: docs/linked_geo_data/environmental_datasets/neighbourhood_datasets/SPF/understanding_SPF.md"
+                  file: docs/linked_geo_data/environmental_datasets/neighbourhood_datasets/SPF/understanding_SPF.md
             - title: Property datasets
               file: docs/linked_geo_data/environmental_datasets/property_datasets/property.md
               sections:

@@ -29,8 +29,8 @@ Cloud probability is derived from Sentinel-2 Level-2A Bottom-of-Atmosphere (BOA)
 
 ## Useful Syntax 
 
-IMAGO has produced useful syntax that can support with calculating annual change, preparing summary statistics, plotting distributions and exploring the areas with the largest increases and decreases in SPF:  https://imago-sdruk.github.io/Imago_training/spf_1.html 
+IMAGO has produced useful syntax that can support with calculating annual change, preparing summary statistics, plotting distributions and exploring the areas with the largest increases and decreases in SPF:  [Training syntax](https://imago-sdruk.github.io/Imago_training/spf_1.html)
 
-IMAGO has also developed a training guide outlining how Sun Probability Framework (SPF) values can be explored and compared across different communities:  https://imago-sdruk.github.io/Imago_training/spf_2.html 
+IMAGO has also developed a training guide outlining how Sun Probability Framework (SPF) values can be explored and compared across different communities: [Training Guide](https://imago-sdruk.github.io/Imago_training/spf_2.html)
 
  
