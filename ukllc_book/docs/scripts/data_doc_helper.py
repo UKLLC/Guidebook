@@ -410,8 +410,8 @@ class LPSDataSet:
              "Participant Count",
              "Number of variables",
              "Number of observations",
-             "Specific Restrictions to Data Use",
-             "Build a Data Request"
+             "Collection age maximum",
+             "Collection age minimum"
             ],
             [
              self.df_ds.iloc[0]["source_table"],  # DS in TRE
@@ -430,10 +430,9 @@ class LPSDataSet:
                  self.df_ds.iloc[0]["source"],
                  self.df_ds.iloc[0]["table"]
                  ),  # Number of variables
-             int(self.df_ds.iloc[0]["num_rows"]),  # Number of observations
-             "None",  # Restrictions to Data Use
-             md.make_hlink("https://explore.ukllc.ac.uk/",
-                           "https://explore.ukllc.ac.uk/")  # data request
+             int(self.df_ds.iloc[0]["num_rows"]) if self.df_ds.iloc[0]["num_rows"] != "" else "",  # Number of observations
+             "TBC",
+             "TBC"
             ]
         ]
 
@@ -676,6 +675,7 @@ class LPSSource:
                 return f"{str(count)} ({str(percentage.round(1))}%)"
         
         lps_website = self.df_ss.iloc[0]["Website"].split("(")[-1].replace(")", "").replace("'", "").replace("}", "")
+        part_count = self.df_ss.iloc[0]["participant_count"]
         
         ss_info_list = [
         [
@@ -707,7 +707,7 @@ class LPSSource:
             self.df_ss.iloc[0]["Owner"],
             md.make_hlink(lps_website, lps_website),  # Website 
             # self.df_ss.iloc[0]["sample_size_at_recruitment"], # Cohort size TBC
-            int(self.df_ss.iloc[0]["participant_count"]),
+            int(part_count) if not pd.isna(part_count) else "0",  # Participants sent to UK LLC
             self.df_ss.iloc[0]["start_date"],
             # self.df_ss.iloc[0]["end_date"], TBC
             self.df_ss.iloc[0]["geographic_coverage_Nations"],
@@ -2185,7 +2185,7 @@ class UKLLCDataSet:
                  self.df_ds.iloc[0]["source"],
                  self.df_ds.iloc[0]["table"]
                  ),  # Number of variables
-             int(self.df_ds.iloc[0]["num_rows"]),  # Number of observations
+             int(self.df_ds.iloc[0]["num_rows"]) if self.df_ds.iloc[0]["num_rows"] != "" else "",  # Number of observations
              "None",  # Restrictions to Data Use
              md.make_hlink("https://explore.ukllc.ac.uk/",
                            "https://explore.ukllc.ac.uk/")  # data request

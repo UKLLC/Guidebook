@@ -361,8 +361,12 @@ def get_num_vars(source: str, dataset: str) -> int:
         api_url + f'datasets/{source}/{dataset}',
         headers={'access-token': API_KEY.strip()})
 
-    return len(pd.DataFrame(json.loads(response.text))
-        ["variable_name"].unique())
+    if len(json.loads(response.text)) == 0:
+        return 0
+
+    else:
+        return len(pd.DataFrame(json.loads(response.text))
+            ["variable_name"].unique())
 
 
 # switched and tested
