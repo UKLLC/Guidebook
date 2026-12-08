@@ -17,6 +17,9 @@ parts:
           file: docs/lps_partner/characteristics/characteristics_intro.md
         - title: Permitted linkages
           file: docs/lps_partner/linkages/lps_linkages.md
+          sections:
+            - title: Legal bases for linkage to NHS records
+              file: docs/lps_partner/linkages/ndoo_s251.md
         - title: Temporal coverage
           file: docs/lps_partner/longevity_of_lps/lps_longevity.md
         - title: Discover LPS data
@@ -107,7 +110,9 @@ parts:
           file: docs/lps_data/lps_profiles/alspac.ipynb
           sections:
             - title: Datasets
-              file: docs/lps_data/datasets/alspac/datasets/alspac_datasets.ipynb
+              file: docs/lps_data/datasets/alspac/datasets/alspac_datasets.
+            - title: ALSPAC tips & FAQs
+              file: docs/lps_data/lps_profiles/tips/alspac_tips.md
         - title: BCS70
           file: docs/lps_data/lps_profiles/bcs70.ipynb
           sections:
@@ -135,6 +140,8 @@ parts:
           sections:
             - title: Datasets
               file: docs/lps_data/datasets/epicn/datasets/epicn_datasets.ipynb
+            - title: EPICN tips & FAQs
+              file: docs/lps_data/lps_profiles/tips/epicn_tips.md  
         - title: EXCEED
           file: docs/lps_data/lps_profiles/exceed.ipynb
           sections:
@@ -189,6 +196,8 @@ parts:
           sections:
             - title: Datasets
               file: docs/lps_data/datasets/nshd46/datasets/nshd46_datasets.ipynb
+            - title: NSHD46 tips & FAQs
+              file: docs/lps_data/lps_profiles/tips/nshd46_tips.md  
         - title: SABRE
           file: docs/lps_data/lps_profiles/sabre.ipynb
           sections:
@@ -199,6 +208,8 @@ parts:
           sections:
             - title: Datasets
               file: docs/lps_data/datasets/teds/datasets/teds_datasets.ipynb
+            - title: TEDS tips & FAQs
+              file: docs/lps_data/lps_profiles/tips/teds_tips.md  
         - title: TRACKC19
           file: docs/lps_data/lps_profiles/trackc19.ipynb
           sections:
@@ -209,6 +220,8 @@ parts:
           sections:
             - title: Datasets
               file: docs/lps_data/datasets/twinsuk/datasets/twinsuk_datasets.ipynb
+            - title: TWINSUK tips & FAQs
+              file: docs/lps_data/lps_profiles/tips/twinsuk_tips.md  
         - title: UKHLS
           file: docs/lps_data/lps_profiles/ukhls.ipynb
           sections:

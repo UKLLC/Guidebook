@@ -1,5 +1,5 @@
 # FAQs about working with LPS data
->Last modified: 11 Nov 2026
+>Last modified: 08 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 10px; border-radius: 5px;"><strong>Answers to researchers' questions about working with Longitudinal Population Study (LPS) data.</strong></div style>  
 <br>
 
@@ -119,7 +119,9 @@ Currently, participants who are in multiple LPS cannot be linked. However, this 
 <details>
 <summary>Is there any information about which variables are the same across multiple LPS?</summary>
 
-There is a dataset of harmonised metadata about the Wellcome Trust (WT) standardised COVID-19 questionnaire that is accessible to all researchers in the TRE. The dataset provides a score as to how closely each LPS’s COVID-19 questionnaire aligns to the WT's COVID-19 questionnaire. The dataset is called Wellcome Trust COVID questionnaire; there is documentation in the TRE 'ReadAll' folder.
+UK LLC has harmonised key socio-demographic variables across all LPS in the TRE. These harmonised variables are available as [UK LLC-managed datasets](../harmonisation/harmonised_intro.md) and can be requested as part of an inital project [application](../applying/apply_intro.md) or subsequent [amendment](../user_guide/requestinganamendment.md).  
+
+There is also a dataset of harmonised metadata about the Wellcome Trust (WT) standardised COVID-19 questionnaire that is accessible to all researchers in the TRE. The dataset provides a score as to how closely each LPS’s COVID-19 questionnaire aligns to the WT's COVID-19 questionnaire. The dataset is called Wellcome Trust COVID questionnaire; there is documentation in the TRE 'ReadAll' folder.
 </details>
 
 

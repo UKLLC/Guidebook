@@ -1,5 +1,5 @@
 # FAQs about NHS England data
->Last modified: 11 Nov 2026
+>Last modified: 08 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 10px; border-radius: 5px;"><strong>Answers to researchers' questions about working with linked NHS England data.</strong></div style>  
 <br>
 
@@ -112,4 +112,10 @@ For health outcomes not covered by these derived datasets, we recommend that res
 <details><summary>How can I find out <b>which LPS</b> permit linkage to NHS England datasets?</summary>
 
 The [Available NHS Health Linkages](../../available_linkages/lps_actual_health.md) guide details which LPS are linked to NHS England datasets.
+</details>
+
+<details><summary>Do NHS <b>National Data Opt-Outs</b> (NDOOs) affect the availability of linked NHS data?</summary>
+
+NDOOs are applied where participants data has flowed for linkage via Section 251 support rather than explicit consent. Please see [Legal bases for linkage to NHSE records](../../lps_partner/linkages/ndoo_s251.md) for a full explanation.
+
 </details>
