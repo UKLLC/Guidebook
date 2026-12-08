@@ -464,8 +464,8 @@ parts:
               file: docs/user_guide/research_notes/02_latham_may26.md
             - title: Linkage quality
               file: docs/user_guide/research_notes/03_lam_sept26.md
-        - title: Identifying individuals in multiple LPS
-          file: docs/user_guide/alf2.md
+            - title: AHAH
+              file: docs/user_guide/research_notes/04_green_dec26.md
     - title: FAQs
       file: docs/faq/faq_intro.md
       

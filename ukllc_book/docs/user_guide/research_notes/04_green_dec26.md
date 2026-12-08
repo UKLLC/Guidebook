@@ -1,7 +1,6 @@
 # Using the AHAH index to understand the links between health and place
 
-## <span style="color:red">DRAFT 
-Published: dd mmm 2026
+Published: 08 December 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 10px; border-radius: 5px;"><strong>By Mark Green, Professor of Health Geography, University of Liverpool, December 2026.</strong></div style>  
 
 
