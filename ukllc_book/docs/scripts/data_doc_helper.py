@@ -1505,7 +1505,9 @@ class NHSEDataSet:
             df_doc["Document Type"] = "Overview"
             df_doc["Title"] = df_doc.apply(lambda row: md.make_hlink(
                 row["file_url"],
-                f"""{row["title"]} V{row["document_version"]} ({int(row["published_year"])!s})"""), axis=1
+                f"""{row["title"]} """ +  f"""V{row["document_version"]} """ + (
+                    f"""({int(row["published_year"])!s})""" if not np.isnan(row["published_year"]) else ""
+                )), axis=1
             )
     
             df_doc = df_doc[
@@ -1528,6 +1530,8 @@ class NHSEDataSet:
                     df_doc
                 ]
             )
+
+            df_doc.reset_index(inplace=True, drop=True)
     
             return DocHelper.style_table("_", df_doc)
     
