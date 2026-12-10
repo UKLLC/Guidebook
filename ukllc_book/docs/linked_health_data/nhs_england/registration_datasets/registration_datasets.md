@@ -1,5 +1,5 @@
 # NHS England registration datasets
->Last modified: 19 Mar 2026
+>Last modified: 10 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>The registration datasets cover deaths, cancer and basic demographics.</strong></div>
 <br>
 
@@ -19,8 +19,7 @@ For further information see the **individual dataset guides.**
 
 | **Dataset**|**Dataset name**|**Grouping**|**Coverage**|**Data available in TRE**|
 |---|:---:|:---:|:---:|:---:|
-|[**CANCER**](../registration_datasets/cancer/cancer.ipynb)|Cancer Registration Data|Cancer|England|01/01/1971 onwards|
-|[**DEMOGRAPHICS**](../registration_datasets/demographics/demographics.ipynb)|Demographics Registration Data|Demographics|England & Wales|01/06/2004 onwards|
-|[**MORTALITY**](../registration_datasets/mortality/mortality.ipynb)|Civil Registrations of Death|Deaths|England & Wales|01/01/1993 onwards|  |
+|[**CANCER**](../registration_datasets/cancer/cancer.ipynb)|Cancer Registration Data|Cancer|England|01/01/1971 - ongoing|
+|[**DEMOGRAPHICS**](../registration_datasets/demographics/demographics.ipynb)|Demographics Registration Data|Demographics|England & Wales|01/06/2004 - ongoing|
+|[**MORTALITY**](../registration_datasets/mortality/mortality.ipynb)|Civil Registrations of Death|Deaths|England & Wales|01/01/1993 - ongoing|  |
 
-ONS: Office for National Statistics

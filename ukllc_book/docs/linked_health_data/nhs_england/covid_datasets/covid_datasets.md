@@ -1,5 +1,5 @@
 # NHS England COVID-19 datasets
->Last modified: 19 Mar 2026
+>Last modified: 10 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>The COVID-19 datasets cover vaccinations, tests and hospitalisations.</strong></div>
 
 ## Timeline for COVID-19 relevant events in the UK:
@@ -28,12 +28,12 @@ For further information see the **individual dataset guides.**
 
 | **Dataset**|**Dataset name**|**Other name**|**Grouping**|**Coverage**|**Data available in TRE**|
 |---|:---:|:---:|:---:|:---:|:---:|
-|[***COVIDSGSS***](../covid_datasets/covidsgss/covidsgss.ipynb)|*COVID-19 Second Generation Surveillance System*|*N/A*|*Testing (Pillars 1, 2, 4<sup>1</sup>)*|*England*|*04/2020 to 02/2024*|
-|[***IELISA***](../covid_datasets/ielisa/ielisa.ipynb)|*COVID-19 UK Non-hospital Antibody Testing Results (Pillar 3)*|*Enzyme-Linked Immunosorbent Assay*|*Testing (Pillars 3, 4<sup>1</sup>)*|*UK*|*09/2020 to 04/2022*|
-|[**NPEX**](../covid_datasets/npex/npex.ipynb)|COVID-19 UK Non-hospital Antigen Testing Results (Pillar 2)|National Pathology Exchange|Testing (Pillars 2, 4<sup>1</sup>)|UK|04/2020 onwards|
-|[***CHESS***](../covid_datasets/chess/chess.ipynb)|*COVID-19 Hospitalisation in England Surveillance System*|*Severe Acute Respiratory Infection (SARI-Watch) surveillance system*|*Hospital*|*England*|*03/2020 to 10/2022*|
-|[**CVS**](../covid_datasets/cvs/cvs.ipynb)|COVID-19 Vaccination Status|N/A|Vaccination|England|12/2020 onwards|
-|[***CVAR***](../covid_datasets/cvar/cvar.ipynb)|*COVID-19 Vaccination Adverse Reactions*|*N/A*|*Vaccination*|*England*|*12/2020 to 01/2023*||
+|[***COVIDSGSS***](../covid_datasets/covidsgss/covidsgss.ipynb)|*COVID-19 Second Generation Surveillance System*|*N/A*|*Testing (Pillars 1, 2, 4<sup>1</sup>)*|*England*|*04/2020 - 02/2024*|
+|[***IELISA***](../covid_datasets/ielisa/ielisa.ipynb)|*COVID-19 UK Non-hospital Antibody Testing Results (Pillar 3)*|*Enzyme-Linked Immunosorbent Assay*|*Testing (Pillars 3, 4<sup>1</sup>)*|*UK*|*09/2020 - 04/2022*|
+|[**NPEX**](../covid_datasets/npex/npex.ipynb)|COVID-19 UK Non-hospital Antigen Testing Results (Pillar 2)|National Pathology Exchange|Testing (Pillars 2, 4<sup>1</sup>)|UK|04/2020 - ongoing|
+|[***CHESS***](../covid_datasets/chess/chess.ipynb)|*COVID-19 Hospitalisation in England Surveillance System*|*Severe Acute Respiratory Infection (SARI-Watch) surveillance system*|*Hospital*|*England*|*03/2020 - 10/2022*|
+|[**CVS**](../covid_datasets/cvs/cvs.ipynb)|COVID-19 Vaccination Status|N/A|Vaccination|England|12/2020 - ongoing|
+|[***CVAR***](../covid_datasets/cvar/cvar.ipynb)|*COVID-19 Vaccination Adverse Reactions*|*N/A*|*Vaccination*|*England*|*12/2020 - 01/2023*||
 
 <sup>1</sup>As explained in the DHSC's <strong><a href="https://assets.publishing.service.gov.uk/media/5e888f05e90e0707799498b3/coronavirus-covid-19-testing-strategy.pdf" target="_blank" rel="noopener noreferrer">COVID-19 Scaling up our testing programmes</a></strong>, four pillars comprised the UK government's approach to testing for SARS-CoV-2.
 **Pillar 1** quantified the number of people with a clinical need, and health and care workers, who returned positive swab (antigen) tests (processed in PHE labs and NHS hospitals).

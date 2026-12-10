@@ -37,13 +37,13 @@ For further information see the **individual dataset guides.**
 
 | **Dataset**|**Dataset name**|**Grouping**|**Coverage**|**Data available in TRE**|
 |---|:---|:---:|:---:|:---|
-|[**HESOP**](../hes_datasets/op/hesop.ipynb)|Hospital Episode Statistics (HES) Outpatients|Outpatients|England|04/2003 onwards|
-|[**HESAPC**](../hes_datasets/apc/hesapc.ipynb)|HES Admitted Patient Care (APC)|Inpatients|England|04/1998 onwards|
-|[***HESAPC_ACP***](../hes_datasets/acp/hesapc_acp.ipynb)|*HES APC Augmented Care Periods*|*Critical care*|*England*|*1997 to 2006*|
-|[**HESAPC_MAT**](../hes_datasets/mat/hesapc_mat.ipynb)|HES APC Maternity|Maternity|England|2000 onwards|
-|[**HESCC**](../hes_datasets/cc/hescc.ipynb)|HES Critical Care|Critical care|England|04/2008 onwards|
-|*[**HESAE**](../hes_datasets/ae/hesae.ipynb)*|*HES Accident & Emergency*|*A&E*|*England*|*04/2007 to 12/2020*|
-|[**ECDS**](../hes_datasets/ecds/ecds.ipynb)|Emergency Care Data Set|A&E|England|10/2017 onwards||
+|[**HESOP**](../hes_datasets/op/hesop.ipynb)|Hospital Episode Statistics (HES) Outpatients|Outpatients|England|04/2003 - ongoing|
+|[**HESAPC**](../hes_datasets/apc/hesapc.ipynb)|HES Admitted Patient Care (APC)|Inpatients|England|04/1998 - ongoing|
+|[***HESAPC_ACP***](../hes_datasets/acp/hesapc_acp.ipynb)|*HES APC Augmented Care Periods*|*Critical care*|*England*|*1997 - 2006*|
+|[**HESAPC_MAT**](../hes_datasets/mat/hesapc_mat.ipynb)|HES APC Maternity|Maternity|England|2000 - ongoing|
+|[**HESCC**](../hes_datasets/cc/hescc.ipynb)|HES Critical Care|Critical care|England|04/2008 - ongoing|
+|*[**HESAE**](../hes_datasets/ae/hesae.ipynb)*|*HES Accident & Emergency*|*A&E*|*England*|*04/2007 - 12/2020*|
+|[**ECDS**](../hes_datasets/ecds/ecds.ipynb)|Emergency Care Data Set|A&E|England|10/2017 - ongoing||
 
 
 ## Purpose of data collection

@@ -1,29 +1,18 @@
 # NHS Wales primary care dataset
->Last modified: 12 Jul 2024
+>Last modified: 10 Dec 2026
+<div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>Primary care dataset covers GP records and prescriptions in Wales.</strong></div>  
+<br>  
 
-## Introduction
+## Summary
+NHS Wales flows an extract of **one primary care dataset** into the UK LLC TRE - see Table 1. 
 
-NHS Wales will flow extracts from the **Welsh Longitudinal General Practice Dataset (WLGP)** into the TRE.
+## Overview of primary care dataset
 
-## Coverage
+**Table 1** Name, coverage and availability of primary care dataset in the UK LLC TRE
 
-The dataset covers 83% of the population of Wales and 80% of GP practices in Wales. 
-Time coverage varies between each GP practice. 
-
-## Content
-
-Attendance and clinical information for all general practice interactions, including patients’ symptoms, investigations, diagnoses, prescribed medication and referrals. Most information is entered by the clinician during the patient consultation. Test results are electronically transferred from secondary care systems. 
-
-Annual summary reports of key demographic metrics, updated quarterly, are available [**here**](https://docs.hiru.swan.ac.uk/display/SATP/WLGP+coverage+reports).
-
-## Coding
-
-The majority of clinicians use either **SNOMED-CT or Read Code** [**Terminology**](../../nhs_england/coding/coding_intro.md), though sometimes these are applied behind the scenes by the clinical system.
-
-## Further information
-This page will be updated once more information about the structure of the WLGP data in the TRE is available.
-
-More details on the WGLP dataset are available via the [**Health Data Research Gateway**](https://web.www.healthdatagateway.org/dataset/33fc3ffd-aa4c-4a16-a32f-0c900aaea3d2).
+| **Dataset**|**Dataset name**|**Grouping**|**Coverage**|**Data available in TRE**|
+|---|:---|:---|:---|:---|
+|WLGP|Welsh Longitudinal General Practice Dataset|GP records|Wales|01/2000 - ongoing|
 
 
 

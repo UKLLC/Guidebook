@@ -343,7 +343,7 @@ parts:
             file: docs/linked_health_data/nhs_wales/registration_datasets/registration_datasets_nhsw.md
           - title: Primary care dataset
             file: docs/linked_health_data/nhs_wales/primary_care/primary_care_nhsw.md
-          - title: Other datasets
+          - title: Audit dataset
             file: docs/linked_health_data/nhs_wales/other_datasets/other_datasets_nhsw.md
         - title: NHS Scotland
           file: docs/linked_health_data/nhs_scotland/nhss_intro.md
@@ -445,6 +445,8 @@ parts:
       sections:
         - title: FAQs about the TRE
           file: docs/user_guide/tre_faq.md
+        - title: Rules for researchers
+          file: docs/user_guide/rulesforresearchers.md
         - title: Logging in
           file: docs/user_guide/loggingin.md
         - title: Getting started
@@ -468,8 +470,6 @@ parts:
           file: docs/user_guide/publishingyourresearch.md
         - title: User support
           file: docs/user_guide/user_support.md
-        - title: Rules for researchers
-          file: docs/user_guide/rulesforresearchers.md
         - title: Research focus
           file: docs/user_guide/research_notes/notes_intro.md
           sections:

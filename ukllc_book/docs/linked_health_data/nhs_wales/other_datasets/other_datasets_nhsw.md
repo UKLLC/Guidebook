@@ -1,21 +1,18 @@
-# NHS Wales other datasets
->Last modified: 08 Jul 2024
-## Introduction
-NHS Wales flows extracts of **four datasets** into the UK LLC TRE that do not fit into the other categories in the UK LLC Guidebook - see Table 1. 
+# NHS Wales audit dataset
+>Last modified: 10 Dec 2026
+<div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>The audit dataset covers critical care treatment in Wales.</strong></div>  
+<br>  
 
-## Coverage of datasets
-Table 1 summarises the **temporal coverage** of the four datasets. All four datasets only cover **Wales**.  
+## Summary
+NHS Wales flows an extract of **one audit dataset** into the UK LLC TRE - see Table 1. 
 
-**Table 1** Names, temporal coverage and availability of datasets in the UK LLC TRE (the dataset in italics is retired)
+## Overview of audit dataset
 
-| **Name in TRE**|**Full name**|**Domain**|**From**|**Until**|**Data available in TRE<sup>1</sup>**|
-|---|:---:|:---:|:---:|:---:|:---:|
-|**OPRD**|Outpatient Referral|Outpatients|01/04/2009|Ongoing|TBC|
-|**MIDS**|Maternity Indicators Dataset|Maternity|01/04/2014|Ongoing|TBC|
-|**WASD**|Welsh Ambulance Services NHS Trust|Ambulance calls|01/04/2013|Ongoing|TBC|
-|**NHSO**|NHS 111 Dataset|NHS 111 calls|01/02/2020|Ongoing|TBC|
+**Table 1** Name, coverage and availability of audit dataset in the UK LLC TRE
 
-<sup>1</sup>As documented in the data sharing agreement.  
+| **Dataset**|**Dataset name**|**Grouping**|**Coverage**|**Data available in TRE**|
+|---|:---|:---|:---|:---|
+|ICNC|Intensive Care National Audit and Research Centre|Critical care|Wales|05/2008 - ongoing|
 
 
 

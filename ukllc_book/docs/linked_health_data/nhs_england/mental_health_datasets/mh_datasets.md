@@ -1,5 +1,5 @@
 # NHS England mental health datasets
->Last modified: 20 Mar 2026
+>Last modified: 10 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>The mental health datasets cover inpatient and community mental health services.</strong></div>
 <br>
 
@@ -24,7 +24,7 @@ For further information see the **individual dataset guides.**
 
 | **Dataset**|**Dataset name**|**Other name**|**Grouping**|**Coverage**|**Data available in TRE**|
 |---|:---:|:---:|:---:|:---:|:---:|
-|[**MHSDS**<sup>1</sup>](../mental_health_datasets/mhsds/mhsds.ipynb)|Mental Health Services Data Set|N/A|General|England|01/04/2016 onwards|
-|[**IAPT**](../mental_health_datasets/iapt/iapt.ipynb)|Improving Access to Psychological Therapies|NHS Talking Therapies for Anxiety and Depression|Talking therapies|England|01/04/2012 onwards| |
+|[**MHSDS**<sup>1</sup>](../mental_health_datasets/mhsds/mhsds.ipynb)|Mental Health Services Data Set|N/A|General|England|01/04/2016 - ongoing|
+|[**IAPT**](../mental_health_datasets/iapt/iapt.ipynb)|Improving Access to Psychological Therapies|NHS Talking Therapies for Anxiety and Depression|Talking therapies|England|01/04/2012 - ongoing| |
 
 <sup>1</sup>MHSDS has two precursor datasets, the Mental Health and Learning Disabilities Data Set (MHLDDS) and the Mental Health Minimum Data Set (MHMDS), which were retired in 2016 and 2015, respectively. Only the MHSDS is currently available in the UK LLC TRE.  

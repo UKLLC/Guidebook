@@ -1,5 +1,4 @@
 # NHS Wales hospital datasets
->
 >Last modified: 10 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>The hospital datasets cover all NHS funded hospital activity in Wales.</strong></div>
 <br>
