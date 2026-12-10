@@ -1,5 +1,5 @@
 # NHS England hospital datasets
->Last modified: 21 May 2026
+>Last modified: 10 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>The hospital datasets cover all NHS funded hospital activity in England.</strong></div>
 <br>
 
@@ -37,13 +37,13 @@ For further information see the **individual dataset guides.**
 
 | **Dataset**|**Dataset name**|**Grouping**|**Coverage**|**Data available in TRE**|
 |---|:---|:---:|:---:|:---|
-|[**HESOP**](../hes_datasets/op/hesop.ipynb)|Hospital Episode Statistics (HES) Outpatients|Hospital|England|04/2003 onwards|
-|[**HESAPC**](../hes_datasets/apc/hesapc.ipynb)|HES Admitted Patient Care (APC)|Hospital|England|04/1998 onwards|
-|[***HESAPC_ACP***](../hes_datasets/acp/hesapc_acp.ipynb)|*HES APC Augmented Care Periods*|*Hospital*|*England*|*1997 to 2006*|
-|[**HESAPC_MAT**](../hes_datasets/mat/hesapc_mat.ipynb)|HES APC Maternity|Hospital|England|2000 onwards|
-|[**HESCC**](../hes_datasets/cc/hescc.ipynb)|HES Critical Care|Hospital|England|04/2008 onwards|
-|*[**HESAE**](../hes_datasets/ae/hesae.ipynb)*|*HES Accident & Emergency*|*Hospital*|*England*|*04/2007 to 12/2020*|
-|[**ECDS**](../hes_datasets/ecds/ecds.ipynb)|Emergency Care Data Set|Hospital|England|10/2017 onwards||
+|[**HESOP**](../hes_datasets/op/hesop.ipynb)|Hospital Episode Statistics (HES) Outpatients|Outpatients|England|04/2003 onwards|
+|[**HESAPC**](../hes_datasets/apc/hesapc.ipynb)|HES Admitted Patient Care (APC)|Inpatients|England|04/1998 onwards|
+|[***HESAPC_ACP***](../hes_datasets/acp/hesapc_acp.ipynb)|*HES APC Augmented Care Periods*|*Critical care*|*England*|*1997 to 2006*|
+|[**HESAPC_MAT**](../hes_datasets/mat/hesapc_mat.ipynb)|HES APC Maternity|Maternity|England|2000 onwards|
+|[**HESCC**](../hes_datasets/cc/hescc.ipynb)|HES Critical Care|Critical care|England|04/2008 onwards|
+|*[**HESAE**](../hes_datasets/ae/hesae.ipynb)*|*HES Accident & Emergency*|*A&E*|*England*|*04/2007 to 12/2020*|
+|[**ECDS**](../hes_datasets/ecds/ecds.ipynb)|Emergency Care Data Set|A&E|England|10/2017 onwards||
 
 
 ## Purpose of data collection
