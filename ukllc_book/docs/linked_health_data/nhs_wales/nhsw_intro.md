@@ -7,6 +7,8 @@
 Although NHS Wales is not the owner of all the datasets (acting as data controller or data processor on behalf of the owner for some), for ease, we refer to all the datasets in these guides as NHS Wales datasets. The datasets cover a **variety of domains and time periods**. Their **geographic coverage is restricted to Wales**.
   
 
+<aside class="admonition note"><p class="admonition-title">Important limitation: restricted clinical codes.</p>Clinical codes relating to HIV/AIDS, sexually transmitted infections, fertility treatment, gender reassignment, miscarriage and termination of pregnancy are removed from NHS Wales datasets at the request of NHS Digital Health and Care Wales - these events will therefore not be identifiable to researchers.
+</aside>
 <br>
 
 >* The UK LLC Data Team does **not change the names of the datasets** when they are ingested to the UK LLC TRE.   
