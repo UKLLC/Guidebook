@@ -335,14 +335,14 @@ parts:
             file: docs/linked_health_data/nhs_wales/linkage_and_processing/linkage_processing_nhsw.md
           - title: Coded variables
             file: docs/linked_health_data/nhs_wales/coding/coding_intro_nhsw.md
+          - title: Primary care dataset
+            file: docs/linked_health_data/nhs_wales/primary_care/primary_care_nhsw.md
           - title: Hospital datasets
             file: docs/linked_health_data/nhs_wales/hospital_datasets/hospital_datasets_nhsw.md
           - title: COVID-19 datasets
             file: docs/linked_health_data/nhs_wales/covid_datasets/covid_datasets_nhsw.md
           - title: Registration datasets
             file: docs/linked_health_data/nhs_wales/registration_datasets/registration_datasets_nhsw.md
-          - title: Primary care dataset
-            file: docs/linked_health_data/nhs_wales/primary_care/primary_care_nhsw.md
           - title: Audit dataset
             file: docs/linked_health_data/nhs_wales/other_datasets/other_datasets_nhsw.md
         - title: NHS Scotland
