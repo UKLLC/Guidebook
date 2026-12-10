@@ -1,6 +1,6 @@
 # NHS Wales audit dataset
 >Last modified: 10 Dec 2026
-<div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>The audit dataset covers critical care treatment in Wales.</strong></div>  
+<div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>The audit dataset covers critical care treatment.</strong></div>  
 <br>  
 
 ## Summary

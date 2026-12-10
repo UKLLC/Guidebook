@@ -1,6 +1,6 @@
 # NHS Wales COVID-19 datasets
 >Last modified: 10 Dec 2026
-<div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>The COVID-19 datasets cover vaccinations, tests and hospitalisations.</strong></div>
+<div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>The COVID-19 datasets cover vaccinations, tests and shieldling.</strong></div>
 
 ## Summary  
 NHS Wales flows extracts of **four COVID-19 datasets** into the UK LLC TRE - see Table 1. All are **retired**. 
