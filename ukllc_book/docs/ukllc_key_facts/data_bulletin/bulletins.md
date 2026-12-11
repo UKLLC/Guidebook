@@ -1,6 +1,6 @@
 # Data Bulletins
 
->Last modified: 23 Sep 2026
+>Last modified: 11 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>UK LLC's quarterly newsletter published by the Data Team.</strong></div>
 <br>
 
@@ -35,7 +35,13 @@ Each edition contains:
 * Spotlight on EXCEED (the Extended Cohort for E-health, Environment and DNA)  
 * Research focus on linkage quality
 
+</details>
 
+
+<details><summary>No. 4 <a href="https://campaign.emailblaster.cloud/MjAxNjU/249.html" target="_blank" rel="noopener noreferrer">December 2026</a></summary>
+
+* Spotlight on TwinsUK
+* Research focus on using the Access to Healthy Assets and Hazards (AHAH) index
 </details>
 <br>
 
