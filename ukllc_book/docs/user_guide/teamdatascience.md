@@ -1,5 +1,5 @@
 # Using Git
->Last modified: 02 Dec 2026
+>Last modified: 11 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>How to use UK LLC Git repositories to promote reproducible and reusable research.</strong></div>
 <br>
 Click on the YouTube link below for a video guide (5 minutes). Alternatively, scroll down to follow the written step-by-step instructions.
@@ -50,12 +50,12 @@ To share syntax and other files with researchers working on your project, you wi
 
 <details>
 <summary>Creating a GitLab repository</summary>
-To access GitLab within the TRE open a browser (recommend Mozilla Firefox) navigate to <strong><a href="https://gitlab.ukllc.ukserp.ac.uk" target="_blank" rel="noopener noreferrer">https://gitlab.ukllc.ukserp.ac.uk</a></strong> or click on the “UKLLC GitLab” icon from the SeRP desktop.
+To access GitLab within the TRE click on the “UKLLC GitLab” icon from the SeRP desktop.
 If you have not already created a GitLab account, you will be asked to do so here. Log in using your SeRP credentials.
 
 1. If this is your first time using GitLab, you’ll need to set up an **SSH (Secure Shell) key pair**. See SeRP UK guide  on how to do this: <strong><a href="https://docs.hiru.swan.ac.uk/display/HDK/GitLab+and+SSH#types-of-ssh-keys-and-which-to-choose" target="_blank" rel="noopener noreferrer">https://docs.hiru.swan.ac.uk/display/HDK/GitLab+and+SSH#types-of-ssh-keys-and-which-to-choose</a></strong>. Having an SSH key set up is essential in allowing you to push to and pull from repositories.
 
-2.	Once SSH keys are set up, in GitLab select “Groups” > “View all groups”, then “UKLLC” from the main menu.
+2.	Once SSH keys are set up, in GitLab select “Groups” from the menu icon with the three lines at the top left of the screen, then “UKLLC” from the main menu.
 
 3.	Here you should see the Subgroups you belong to. This should include all projects you belong to and “ReadAll”:  
 
@@ -63,7 +63,7 @@ If you have not already created a GitLab account, you will be asked to do so her
 
 4.	To create a version-controlled area within your project space you’ll need to create a “project” (known as a repository in Git) within your subgroup.
 
-5.	To do this, click on the subproject you want to version control within (in this case LLC_9999) and click “New project”:  
+5.	To do this, click on the subproject you want to version control within (in this case LLC_9999) and click “Create project”:  
 
 <img src="../images/user_guide/image-22.png" width="600"/>
 
@@ -73,7 +73,7 @@ If you have not already created a GitLab account, you will be asked to do so her
 
 <img src="../images/user_guide/image-23.png" width="600"/>
 
-8.	Decide/create a folder in your project working space (Windows Explorer) containing files for version control. This folder should contain syntax and documentation only, not data. Data should be stored in a separate folder.
+8.	Decide/create a folder in your S:\ drive project working space (in Windows Explorer) containing files for version control. This folder should contain syntax and documentation only, not data. Data should be stored in a separate folder.
 
 9.	Open Git BASH and cd (change directory) to folder “S:\#insertProjectName#\#insertFolderName#”, e.g.  
 
@@ -85,7 +85,7 @@ If you have not already created a GitLab account, you will be asked to do so her
 
 11.	You’ll need to add a “remote” to tell Git which remote repository in GitLab is tied to the specific local folder on your computer. The remote tells Git where to push or pull from. For this you’ll need a project path.
 
-12.	To get your project path go to the project page in GitLab, click the ‘Clone’ drop down and copy the address from ‘Clone with SSH’ cell:  
+12.	To get your project path go to the project page in GitLab, click the ‘Code’ drop down and copy the address from the ‘Clone with SSH’ cell:  
 
 <img src="../images/user_guide/image-26.png" width="600"/>  
 
@@ -156,11 +156,11 @@ To set your repository to **Public** visibility:
 If you wish to use code developed by another researcher you need to **clone** the repository from the ReadAll GitLab:
 1.	Within the TRE click on **UKLLC GitLab** from the SeRP desktop.
 2.	From main menu select “Groups” > “View all groups”, select “UKLLC”, then select “ReadAll”.
-3.	Here you will see all repositories returned to UK LLC, select the repository you want to clone and click on the Clone dropdown and copy the text under “Clone with SSH”:  
+3.	Here you will see all repositories returned to UK LLC, select the repository you want to clone and click on the Code dropdown and copy the text under “Clone with SSH”:  
 
 <img src="../images/user_guide/image-35.png" width="600"/>
 
-4.	Open Git BASH and change directory (“cd #insertFilePath”) to folder in your project file storage area where you want to clone files to and type: (replacing the repository name with the one copied in the previous step):  
+4.	Open Git BASH and change directory (“cd #insertFilePath”) to folder in your project file storage area (in S:\ drive) where you want to clone files to and type: (replacing the repository name with the one copied in the previous step):  
 
 <img src="../images/user_guide/image-36.png" width="600"/>
 

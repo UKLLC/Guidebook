@@ -1,5 +1,5 @@
 # Available software
->Last modified: 11 Nov 2026
+>Last modified: 02 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>This guide details the software available in the UK LLC Trusted Research Environment (TRE).</strong></div>  
 <br>
 
@@ -14,7 +14,7 @@ UK LLC supports researchers in using their preferred software packages. The foll
 If you prefer to use **other software**, please contact [**support@ukllc.ac.uk**](mailto:support@ukllc.ac.uk) and the UK LLC Data Team will coordinate review of your request. Please be aware that alternative software packages may incur a fee. 
 
 ## SQL Server Management Studio  
-SQL Server Management Studio can be used to **view and query your data**. To explore your database views, open the software package and connect to the server ‘**SERPSQL**’. Under ‘Databases’ in the Object Explorer, navigate to the ‘**UKSERPUKLLC**’ folder, where you can explore your ‘**Views**’ and '**Tables**'. Data and metadata are found in ‘Views’ and Codelists in ‘Tables’.  
+SQL Server Management Studio can be used to **view and query your data**. To explore your database views, open the software package and connect to the server ‘**SERPSQL**’, ensuring you check the 'Trust server certificate' box. Under ‘Databases’ in the Object Explorer, navigate to the ‘**UKSERPUKLLC**’ folder, where you can explore your ‘**Views**’ and '**Tables**'. Data and metadata are found in ‘Views’ and Codelists in ‘Tables’.  
 
 To **browse the data** in a specific view, right click on the view name and ‘**Select Top 1000 Rows**’. This will produce a grid-view of the first 1,000 rows of data and a query window where data can be queried using SQL commands. This also works for tables.  
 
@@ -24,7 +24,7 @@ Click on the YouTube link below for a short video guide (70 seconds).
 
 
 ## Python
-To use python and install any packages, you need to create your own **Anaconda environment**. You should do this **before running any code**. This enables you to pip and conda install packages **without barriers**. 
+To use python and install any packages, you need to create your own **Anaconda environment** in your user folder (P:\ drive). You should do this **before running any code**. This enables you to pip and conda install packages **without barriers**. 
 
 ### Creating a new environment
 Click on the YouTube link below for a short video guide (60 seconds).
@@ -44,7 +44,7 @@ We provide an **automatic means** of creating an environment, but you are welcom
 
 Once complete the script will have created a **new environment** in the location: '**P:/%USERNAME%/envs**' called '**env1**'. Therefore, the **environment name** will be '**P:/%USERNAME%/envs/env1**'.
 
-The **batch file** ('create_python_env.bat') can be **edited** if you wish to store your environment in a **different location** or would like to **name it differently**. Please take a **copy** of the batch file and **save it** in your project area before editing. The environment will be created in the P: drive because this is a drive available only to you and accessible from whichever remote desktop you are assigned on login.
+The **batch file** ('create_python_env.bat') can be **edited** if you wish to store your environment in a **different location** or would like to **name it differently**. Please take a **copy** of the batch file and **save it** in your project folder (in S:\ drive) before editing. The environment will be created in the P:\ drive because this is a drive available only to you and accessible from whichever remote desktop you are assigned on login.
 
 ### Using your new environment
 <aside class="admonition danger"><p class="admonition-title">ALWAYS SAVE YOUR WORK ON THE P:\ OR S:\ DRIVE</p>Once you log off, restart or shutdown the virtual machine that you are using in the TRE, the machine is rebuilt and the majority of the C:\ drive wiped.</aside>  
@@ -64,12 +64,12 @@ Click on the YouTube link below for a short video guide (60 seconds).
 
 [![Image alt text](https://img.youtube.com/vi/29pMeZ3DQPw/0.jpg)](https://www.youtube.com/watch?v=29pMeZ3DQPw)
 
-We recommend using **Juypter notebook** and we have prepared a template notebook with a comprehensive suite of helper functions. You will find this in: '**S:\ReadAll\python_help\notebook_helper**'. There are two files of note here, '**notebook_template.ipynb** and '**notebook_helper.py**'. Make sure to copy them both into your project’s working directory. The notebook template will guide you through how to pull your data and operate on it, using functions from the notebook helper program. You needn’t look into the underlying code in the notebook helper, but you are welcome to make changes should you wish. 
+We recommend using **Juypter notebook** and we have prepared a template notebook with a comprehensive suite of helper functions. You will find this in: '**S:\ReadAll\python_help\notebook_helper**'. There are two files of note here, '**notebook_template.ipynb** and '**notebook_helper.py**'. Make sure to copy them both into your project folder (in S:\ drive). The notebook template will guide you through how to pull your data and operate on it, using functions from the notebook helper program. You needn’t look into the underlying code in the notebook helper, but you are welcome to make changes should you wish. 
 
 <aside class="admonition note"><p class="admonition-title">Using VS Code in the TRE</p>To use VS Code with extensions enabled, you need to launch it from the desktop icon: Visual Studio Code with Extensions.</aside>
 
 
-**Note**: for **Jupyter notebooks** you may want to change directory to your working directory **before running the application**.
+**Note**: for **Jupyter notebooks** you may want to change directory to your project folder (in S:\ drive) **before running the application**.
 
 ## R and RStudio
 ### Using the R helper
@@ -82,7 +82,7 @@ If you are planning on using R, an **R helper** is provided in '**S:\ReadAll\r_h
 The **R helper** specifies the version of R that is required. For more information on how to change your R version please see the section 'Specifying the version of R within RStudio' in the next section.
 
 To use the R helper:
-1.	Take copies of both scripts '**r_label_helper.R**' and '**r_label_functions.R**' and save copies to your working area. This is because you will need to **edit** 'r_label_helper.R' with your project specifics and requirements.
+1.	Take copies of both scripts '**r_label_helper.R**' and '**r_label_functions.R**' and save copies to your project folder (in S:\ drive). This is because you will need to **edit** 'r_label_helper.R' with your project specifics and requirements.
 2.	Once you have **local copies**, ensure both scripts are in the **same directory** because '**r_label_helper.R**' will expect to find '**r_label_functions.R**' 
 3. Open '**r_label_helper.R**' with **RStudio** and find the comment '**ACTION1: enter/update project number...**'. Update the **proj_no variable** to your project number in the form '**LLC_XXXX**'  
 <img src="../images/user_guide/image-9.png" width="600"/>
@@ -146,7 +146,7 @@ If you are having issues with upgrading R and package compatibility issues, plea
 For more information on using R and R studio in the TRE  visit the [SeRP guidance](https://ukserp.atlassian.net/wiki/spaces/HDK/pages/16712639/RStudio+and+R).
 
 ## Stata
-The 'Stata helper' script in the TRE extracts and labels all the datasets provisioned to your project, saving them in your project working space. Alternatively, you can manually retrieve and label the data one table at a time. 
+The 'Stata helper' script in the TRE extracts and labels all the datasets provisioned to your project, saving them in your project folder (in S:\ drive). Alternatively, you can manually retrieve and label the data one table at a time. 
 
 ### Using the Stata helper  
 **N.B. Before using the Stata helper, you need to create a python environment.** The steps for doing this are described in ['Creating a new environment'](#creating-a-new-environment) above.
@@ -156,7 +156,7 @@ Once you have created a your python environment, click on the Youtube link below
 [![Image alt text](https://img.youtube.com/vi/arWQzkiQcv0/0.jpg)](https://www.youtube.com/watch?v=arWQzkiQcv0)
 
 
-The Stata helper script is provided in the folder '**S:\ReadAll\stata_help**'. The batch file 'run_stata_helper.bat' runs the script 'py_stata_helper.py'. This python script will extract data from your project views, add variable and value labels and save **stata format (.dta) files** to your project working space in the folder 'S:\LLC_XXXX\data\stata_w_labs'.  
+The Stata helper script is provided in the folder '**S:\ReadAll\stata_help**'. The batch file 'run_stata_helper.bat' runs the script 'py_stata_helper.py'. This python script will extract data from your project views, add variable and value labels and save **stata format (.dta) files** to your project folder: 'S:\LLC_XXXX\data\stata_w_labs'.  
 
 To use the helper:
 1. Search for Stata19 in the Windows Start Menu, then open and immediately close the Stata19 app. (This step 'delivers' the software to the virtual desktop.)
@@ -172,7 +172,7 @@ To use the helper:
 To retrieve the full contents of a data view in Stata run:
 *odbc load, exec(“select * from #INSERTVIEWNAME#”) dsn(LLC_DB)*  
 
-View names can be found in the '**available_views**' folder in your project space. Replace #INSERTVIEWNAME# with the view name you’d like to retrieve. This must include schema, which is usually your project number e.g.
+View names can be found in the '**available_views**' folder in your project folder in S:\ drive. Replace #INSERTVIEWNAME# with the view name you’d like to retrieve. This must include schema, which is usually your project number e.g.
 *odbc load, exec('select * from LLC_9999.bcs70_basic_demographic_v0001_20211101') dsn(LLC_DB)*  
 
 Variables and value labels can be retrieved via the following database views: 
@@ -182,16 +182,16 @@ Variables and value labels can be retrieved via the following database views:
 ### Using Stata with Jupyter Notebook
 If using Stata, we recommend building your analyses into a **Jupyter Notebook**. Jupyter Notebook allows you to execute code and to create visualisations with narrative text in one document (a 'notebook'). This enables researchers to easily **share their code** and **research findings**. If you are new to Jupyter, we recommended that you familiarise yourself using online tutorial/training material.
 
-Stata in Jupyter is invoked using the **IPython kernal**, so you can use Python and Stata in the same environment. To use Stata within Jupyter you will first need to [**create your own python environment**](#creating-a-new-environment) and run the [**Stata helper**](#using-the-stata-helper) to convert your database views into Stata files. Once you’ve completed these two steps, you can begin with Stata in Jupyter:
-1.	Launch Anaconda Prompt by typing into the Search bar.
+Stata in Jupyter is invoked using the **IPython kernel**, so you can use Python and Stata in the same environment. To use Stata within Jupyter you will first need to [**create your own python environment**](#creating-a-new-environment) and run the [**Stata helper**](#using-the-stata-helper) to convert your database views into Stata files. Once you’ve completed these two steps, you can begin with Stata in Jupyter:
+1.	Launch Anaconda Prompt by typing into the Search bar or double clicking the Anaconda Prompt icon on the desktop.
 2.	Type: *conda activate "P:/%USERNAME%/envs/env1"* replacing %USERNAME% with your actual username. This will switch you to your custom environment.
 3.	Change directory to where you want to save your workings by typing: *S:* and then *cd "LLC_9999\syntax"* replacing "*LLC_9999\syntax"* with target working directory.
 4.	Within Anaconda Prompt type: *jupyter notebook*. This will launch Jupyter Notebook with your custom environment and working directory pre-configured. 
-5.	When Jupyter has loaded, select 'New' and 'Python 3' (Warning 404 message will flash up for approx. 10 secs – ignore):  
+5.	When Jupyter has loaded, select 'New' and 'Python 3 (ipykernel)' (Warning 404 message may flash up for approx. 10 secs – ignore):  
 <img src="../images/user_guide/image-13.png" width="700"/>
 6.	You are now ready to execute code. In cell 1 type: *pip install --upgrade --user stata_setup*. Then press the **>Run** button on the menu bar.
 7. In cell 2 type: *import stata_setup*  **>Run**
-8. In cell 3 type: *stata_setup.config(‘C:/Program Files/Stata18’, ‘se’)*  **>Run**
+8. In cell 3 type: *stata_setup.config(‘C:/Program Files/Stata19’, ‘se’)*  **>Run**
 
 This will configure your stata setup:  
 <img src="../images/user_guide/image-12.png" width="700"/>
