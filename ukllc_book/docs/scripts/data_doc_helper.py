@@ -1501,11 +1501,11 @@ class NHSEDataSet:
             )
 
             df_doc = md.get_document_metadata_dataset()
-            df_doc = df_doc[(df_doc["table"] == self.dataset) & (df_doc["is_visible"] == visible_only)]
+            df_doc = df_doc[(df_doc["table"] == self.dataset) & (df_doc["is_visible"] == visible_only) & (df_doc["is_latest"] == True)]
             df_doc["Document Type"] = df_doc["doc_type_name"]
             df_doc["Title"] = df_doc.apply(lambda row: md.make_hlink(
                 row["file_url"],
-                f"""{row["title"]} """ +  f"""V{row["document_version"]} """ + (
+                f"""{row["title"]} """ +  (f"""V{row["document_version"]} """ if row["document_version"] != "" else "") + (
                     f"""({int(row["published_year"])!s})""" if not np.isnan(row["published_year"]) else ""
                 )), axis=1
             )
