@@ -1483,7 +1483,7 @@ class NHSEDataSet:
                     ))
 
 
-    def documentation_new(self):
+    def documentation_new(self, visible_only: bool = True):
             """Creates and displays docs showing change log for the dataset DOIs
     
             Returns:
@@ -1499,17 +1499,18 @@ class NHSEDataSet:
                 "Author/Organisation": ["UKLLC"],
                 "Description": [f"Get the most from {self.dataset} by reading the UK LLC dataset guide. It explains the dataset structure, strengths, limitations, evolution, coding systems used and tips for researchers."]}
             )
-    
+
             df_doc = md.get_document_metadata_dataset()
-            df_doc = df_doc[df_doc["table"] == self.dataset]
-            df_doc["Document Type"] = "Overview"
+            df_doc = df_doc[(df_doc["table"] == self.dataset) & (df_doc["is_visible"] == visible_only)]
+            df_doc["Document Type"] = df_doc["doc_type_name"]
             df_doc["Title"] = df_doc.apply(lambda row: md.make_hlink(
                 row["file_url"],
                 f"""{row["title"]} """ +  f"""V{row["document_version"]} """ + (
                     f"""({int(row["published_year"])!s})""" if not np.isnan(row["published_year"]) else ""
                 )), axis=1
             )
-    
+
+            df_doc = df_doc.sort_values(by=["rank_order"], ascending=True)
             df_doc = df_doc[
                 [
                     "Document Type",
@@ -1523,7 +1524,7 @@ class NHSEDataSet:
                     "description": "Description"
                 }
             )
-    
+
             df_doc = pd.concat(
                 [
                     df_understanding,
