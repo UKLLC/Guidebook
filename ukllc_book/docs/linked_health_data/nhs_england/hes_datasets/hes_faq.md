@@ -1,5 +1,5 @@
 # FAQs about HES data
->Last modified: 22 May 2026
+>Last modified: 09 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 10px; border-radius: 5px;"><strong>Answers to researchers' questions about working with linked hospital data.</strong></div style>  
 <br>
 
@@ -21,7 +21,7 @@ UK LLC is considering the way it makes linked health records available, by initi
 
 <details>
 <summary>What is the difference between the <b>HES*</b> datasets and the <b>HES*_OTR</b> datasets?</summary>
-OTR stands for 'other'. These tables include information not found in the main HES* tables. They are provisioned automatically to all projects using HES data as they are a subset of HES. In the most recent extract of NHSE data (expected to be available in summer 2026), the _OTR versions don't exist. All the HES data will be in the main HES tables.
+OTR stands for 'other'. These tables included information not found in the main HES* tables. They used to be provisioned automatically to all projects using HES data as they were a subset of HES. In the most recent extracts of NHSE data (available from summer 2026 onwards), the _OTR versions no longer exist, and all the HES data is the main HES tables.
 </details>
 
 <details>
@@ -33,6 +33,8 @@ OTR stands for 'other'. These tables include information not found in the main H
 See below for data and sub table lookup relationships. Note: HESCC is a subset of HESAPC 
 
 <img src="../../../images/user_guide/Picture2.png" width="400"/>  
+
+N.B. the _MAT and _ACP datasets were amalgamated into HESAPC in the NHSE extract available via UK LLC from summer 2026 onwards. Only projects provisioned before this date will include these sub tables.
 
 </details>
 

@@ -1,5 +1,5 @@
 # Understanding the MSDS V1.5
->Last modified: 25 Nov 2026
+>Last modified: 18 Dec 2026
 
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>The Maternity Services Data Set (MSDS) is a record of NHS-funded maternity services in England.</strong></div>  
 
@@ -61,6 +61,8 @@ The amount of missing data varies widely between variables and across datasets. 
 There is a large amount of missing data in MSDS V1.5. Researchers should be aware that it is unlikely to contain complete information about each included pregnancy, and is not a comprehensive record of all pregnancies in England during the period covered.  
 
 Cross-referencing pregnancies recorded in the MSDS V1.5 with both MSDS V2.0 and self-reported data may help researchers to identify maternity events not recorded in MSDS V1.5.
+
+Additional information about maternity episodes is also available in [HESAPC](../apc/hesapc.ipynb). Some measures are available in both datasets (e.g. ethnicity of the mother and the baby’s birth weight) and some are unique to one specific data set (e.g. only the MSDS collects the mother’s smoking status and the first feed information, while only HESAPC_MAT collects the length of hospital stay and the number of babies delivered per pregnancy).
   
 ## 12. Useful syntax
 Below we will include syntax that may be helpful to other researchers in the UK LLC TRE. For longer scripts, we will include a snippet of the code plus a link to the <a href="https://github.com/UKLLC" target="_blank" rel="noopener noreferrer">UK LLC Github</a> repository where you can find the full scripts.

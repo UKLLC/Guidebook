@@ -1,5 +1,5 @@
 # Understanding the HESAPC dataset
->Last modified: 04 Dec 2026
+>Last modified: 16 Dec 2026
 
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>HESAPC is a record of inpatient care in NHS hospitals in England.</strong></div>  
 
@@ -8,12 +8,14 @@ The APC (admitted patient care) dataset records summary information about all **
 NHS England defines an admission as any activity that takes up a hospital bed. This includes:  
 * day cases allocated a hospital bed
 * emergency and planned stays
-* births  
+* births<sup>1</sup>  
 
-N.B. What constitutes an inpatient procedure **varies between hospitals**.  
-Admission thresholds can also vary within hospitals depending on patient characteristics such as car ownership, caring responsibilities, distance from home.
+N.B. What constitutes an inpatient procedure **varies between hospitals**. Admission thresholds can also vary within hospitals depending on patient characteristics such as car ownership, caring responsibilities, distance from home.
 
-<aside class="admonition warning"><p class="admonition-title">HESAPC is primarily a financial dataset; data are collected for the reimbursement of hospital activity</p>As with all NHS England datasets, it is not designed to be used for research.</aside>
+<aside class="admonition danger"><p class="admonition-title">HESAPC is primarily a financial dataset; data are collected for the reimbursement of hospital activity</p>As with all NHS England datasets, it is not designed to be used for research.</aside>  
+
+><small>**Note**  
+><sup>1</sup> Maternity data are also collected in the Maternity Services Data Set ([MSDS](../msds/msds.ipynb)). Some measures are available in both (e.g. ethnicity of the mother and the baby’s birth weight) and some are unique to one specific data set (e.g. only the MSDS collects the mother’s smoking status and the first feed information, while only HESAPC_MAT collects the length of hospital stay and the number of babies delivered per pregnancy). </small>
 
 ## 2. Strengths of HESAPC  
 Although not designed as a research resource, there are many advantages to using the HESAPC dataset for research. For example:  
@@ -51,7 +53,7 @@ Some data (e.g. postcode, date of birth) are generated automatically from local 
 ### a) Admissions and periods of care
 Data in the HESAPC dataset are organised into **episodes** and **spells**. Each row in the dataset indicates a **Finished Consultant Episode (FCE)**, which is a continuous period of care under one consultant at a single hospital. A **spell** is a continuous period of care within a single hospital from admission to discharge or death (more commonly called an 'admission').  
 
-Most patients in the HESAPC datasets are represented by one row of data (i.e. a spell comprising one episode), but others may be represented by multiple rows if they move between consultants within or between hospitals (see the scenario below). In the **HESAPC_MAT** dataset, each birth generates at least two episodes, one recording details of the delivery (relating to the mother) and one episode per child delivered (relating to the child). 
+Most patients in the HESAPC datasets are represented by one row of data (i.e. a spell comprising one episode), but others may be represented by multiple rows if they move between consultants within or between hospitals (see the scenario below). 
 
 If the patient was seen by multiple consultants during the same stay at the same hospital, a spell may contain one or more FCEs, i.e. one or more rows of data per patient (see figure 1). The first (or only) FCE can also be called a **Finished Admission Episode (FAE)** and the final (or only) FCE can also be called a **Discharge Episode**. This is why there are more FCEs than FAEs in the APC dataset: <a href="https://digital.nhs.uk/data-and-information/publications/statistical/hospital-admitted-patient-care-activity" target="_blank" rel="noopener noreferrer"> https://digital.nhs.uk/data-and-information/publications/statistical/hospital-admitted-patient-care-activity.</a>
 
@@ -92,6 +94,9 @@ Note:
 
 ## 9. Availability in the UK LLC TRE
 The UK LLC TRE holds an extract of the HESAPC dataset, going back to 1998. The HESAPC records of participants in UK LLC's partner LPS, where individual or LPS permissions allow linkage to NHS data, are included in the TRE. UK LLC does not hold any information about people who are not part of a partner LPS or about LPS participants who have requested that their NHSE data not be shared via UK LLC.
+
+<aside class="admonition note"><p class="admonition-title">HESAPC subsidiary tables</p>The earliest HESAPC datasets in the UK LLC TRE were supplemented by two subsidiary datasets: HESAPC_APC (Augmented Patient Care) and HESAPC_MAT (Maternity). These have now been incorporated into the main HESAPC dataset.</aside>
+
 
 More detailed information about the UK LLC's HESAPC extract is [here](../apc/hesapc.ipynb).
 
