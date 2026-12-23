@@ -1,5 +1,5 @@
 # Requesting an amendment
->Last modified: 16 Jan 2026
+>Last modified: 23 Dec 2026
 
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 10px; border-radius: 5px;"><strong>How to apply to change aspects of your project.</strong></div style>
 
@@ -27,7 +27,7 @@ UK LLC **informs LPS** of all amendments to projects that involve their data and
 Each **approved** amendment is indicated by an **increment to the letter** appended to the project reference number. E.g. for project llc_0006, the original approved application is llc_0006_a and the first approved amendment is llc_0006_b.
 
 ## Request new data
-> UK LLC checks that any request for new data falls within the **scope** of the approved project. If the request falls outside the scope of the project, the research team is invited to submit a **new application**.
+<aside class="admonition note"><p class="admonition-title">UK LLC checks that any request for new data falls within the scope of the approved project. If the request falls outside the scope of the project, the research team is invited to submit a new application.</aside>  
 
 You can request to access (1) additional data from **LPS previously approved** for your project, (2) data from **additional LPS**, and/or (3) **additional linked data**. Each type of data amendment requires a different level of review as detailed below:
 
@@ -42,6 +42,8 @@ b) Review also by UK LLC Linked Data Review Panel if the data are linked.
 
 3.	**Additional linked data**:  
 a) Review by LPS DACs & UK LLC Linked Data Review Panel.
+
+>Once your data amendment has been approved, and the additional data provisioned, the updated files will appear as a new data views in your TRE project folder. To access these, you will need to [re-pull them from the SQL server](../user_guide/gettingstarted.md#3-retrieving-data--odbc-connection). 
 
 ## Add or remove a researcher
 ### Add a researcher

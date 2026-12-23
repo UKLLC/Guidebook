@@ -1,5 +1,5 @@
 # FAQs about working with LPS data
->Last modified: 08 Dec 2026
+>Last modified: 23 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 10px; border-radius: 5px;"><strong>Answers to researchers' questions about working with Longitudinal Population Study (LPS) data.</strong></div style>  
 <br>
 
@@ -16,6 +16,11 @@ The **'Data'** tab at the top of the page provides the option to search in Study
 <details><summary>How can I find out which LPS permit linkage to which datasets?</summary>
 
 The [Available Linkages](../available_linkages/lps_actual_linkages.md) guide details the linked data available for each partner LPS. The [Permitted Linkages](../lps_partner/linkages/lps_linkages.md) guide includes linked data that will flow into the TRE in the future when the required governance and data pipeline requirements are completed.
+</details>
+
+<details><summary>How can I find out how many participants from specific LPS are in each linked NHS England dataset?</summary>
+
+Each NHSE dataset has a Guidebook page which summarises its content and **number of participants included per LPS**, plus links to dataset guides and resources (where available), and the dataset version history. On each of these pages, Table 2 is 'Participant counts by LPS'. E.g., [HESOP (outpatients)](../linked_health_data/nhs_england/hes_datasets/op/hesop.ipynb).
 </details>
 
 <details>

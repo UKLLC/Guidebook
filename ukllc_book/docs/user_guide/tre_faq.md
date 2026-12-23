@@ -1,5 +1,5 @@
 # FAQs about working in the TRE
->Last modified: 11 Nov 2026
+>Last modified: 23 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 10px; border-radius: 5px;"><strong>Answers to researchers' queries about accessing and working in the UK LLC TRE.</strong></div style>  
 <br>  
 
@@ -87,6 +87,12 @@ To connect to the SSMS for the first time, use <b>Windows Authentication</b> and
 <summary>What should I do if I have forgotten my password for the TRE?</summary>
 You can request a new password from SeRP by by entering either your TRE username or email address at: <a href="https://portal.ukllc.ukserp.ac.uk/requestnewpassword" target="_blank" rel="noopener noreferrer">https://portal.ukllc.ukserp.ac.uk/requestnewpassword</a>  
 </details>  
+
+<details>
+<summary>What can I do if I've mis-typed my password and am locked out of the TRE?</summary>  
+
+If you are locked out of your TRE account you can email the [SeRP helpdesk](mailto:helpdesk@chi.swan.ac.uk) asking for the account to be unlocked. However, account permissions are refreshed overnight, so you should be able to access your account the next day without contacting SeRP.
+</details>
 
 <details>
   <summary>What should I do if I can't connect to the TRE?</summary>

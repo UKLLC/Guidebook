@@ -1,9 +1,15 @@
 # FAQs about NHS England data
->Last modified: 08 Dec 2026
+>Last modified: 23 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 10px; border-radius: 5px;"><strong>Answers to researchers' questions about working with linked NHS England data.</strong></div style>  
 <br>
 
 **Content of NHSE datasets**
+
+<details>
+<summary>How do I find out which LPS participants have records in each of the NHSE datasets?</summary>
+
+UK LLC's [patient service usage](../../ukllc_managed_data/datasets/nhse_reference/nhse_patient_service_usage.ipynb) dataset contains summary information about when people were last 'seen' in NHSE records. For each LPS participant (included in one or more NHSE datasets), 'patient service usage' includes a count of the number of times the individual appears in each NHSE dataset, the date on which they were last recorded in that dataset, and the date they were last recorded anywhere in UK LLC-held NHSE records.
+</details>
 
 <details>
 <summary>Does UK LLC check the <B>accuracy</B> of health records?</summary>

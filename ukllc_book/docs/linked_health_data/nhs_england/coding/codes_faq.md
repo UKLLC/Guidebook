@@ -1,5 +1,5 @@
 # FAQs about codes used in Electronic Health Records (EHRs)
->Last modified: 22 May 2026
+>Last modified: 23 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 10px; border-radius: 5px;"><strong>Answers to researchers' questions about diagnostic and procedural codes.</strong></div style>  
 <br>
 
@@ -67,4 +67,23 @@ A summary of which datasets use which codes is on Guidebook's [Coded variables](
 <summary><b>HESAE</b> includes both ICD-10 and AEDIAG codes - which should I select?</summary>
 
 Although ICD-10 codes are permissible within HESAE, approx. 98% of the coding uses the AEDIAG ('Accident and Emergency Diagnosis') scheme. When requesting the HESAE, it is advisable to provide a code list based on AEDIAG rather than on ICD-10. More information on the HESAE dataset is [here](../hes_datasets/ae/understanding_hesae.md). An explanation of the AEDIAG coding system is available in the <a href="https://v2.datadictionary.nhs.uk/web_site_content/pages/codes/administrative_codes/a_amp_e_diagnosis_tables.asp@shownav=1.html" target="_blank" rel="noopener noreferrer">NHS Data Dictionary</a>.
+</details>
+
+<details>
+
+<summary>UK LLC's <b>Codelist Template</b> includes the columns 'Code', 'Description', and 'Health Domain Grouping'. What should I put in each of these?</summary>  
+
+| Code | Description | Health Domain Grouping |
+|:---|:---|:---|
+| One clinical code per line, from the [**classification system**](../../nhs_england/coding/coding_intro.md) used in the dataset (e.g. ICD-10 in HESAPC, AEDIAG in HESAE) | The clinical code's descriptive label | This field is used to group codes when they are provisioned to projects in the TRE |
+| *Examples (using ICD-10):*| |
+| <small>**Code**</small> | <small>**Description**</small> | <small>**Health Domain Grouping**</small><sup>*</sup> |
+| J20 | Acute bronchitis | Respiratory |
+| J32 | Chronic sinusitis | Respiratory |
+| F32 | Depressive episode | Mental health |
+| F20 | Schizophrenia | Mental health |  
+
+***Note***  
+<sup>*</sup> Health Domain Groupings can be unique to each project. They are included for the researcher's benefit, and do not have to match classifications used elsewhere. 
+
 </details>
